@@ -13,7 +13,7 @@ QQ 机器人（SnowLuma + OneBot + qq-bridge + DSH）的部署、调优与踩坑
 | [11-人格卡-闽越对线王](11-人格卡-闽越对线王.md) | 群专用对线人格卡 |
 | [12-会话繁忙与对线收敛排查](12-会话繁忙与对线收敛排查.md) | `promptQueues` 永久繁忙锁死 + 角色卡四道闸导致「骂到一半自己收」的定位与修复 |
 | [13-角色卡切换与上下文治理](13-角色卡切换与上下文治理.md) | @自己识别、换角色/清上下文的遗漏项、q-memory 定期压缩、重复发送去重、表情禁用、** |
-| [chat-data/](chat-data/README.md) | 4 个群 7008 条脱敏群聊语料（`messages.jsonl`） |
+| [chat-data/](chat-data/README.md) | 服务器全量聊天语料：4 群 + 5 私聊 **8967 条**（`messages.jsonl`）+ **75 条**表情回应（`reactions.jsonl`），已脱敏 |
 
 ## 维护约定
 
